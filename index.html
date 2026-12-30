@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yacine Doudou, développeur web junior à Trois-Rivières</title>
+  <meta name="description" content="Portfolio de Yacine Doudou, finissant en informatique à l’UQTR : applications web en React, TypeScript, PostgreSQL et Firebase.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="accueil">
+  <div class="cadre">
+    <nav>
+      <a class="nom" href="#">Yacine Doudou</a>
+      <a href="#projets">Projets</a> <a href="#competences">Compétences</a> <a href="#a-propos">À propos</a> <a href="#parcours">Parcours</a> <a href="#contact">Contact</a> 
+      <a href="en/index.html" hreflang="en" lang="en">English</a>
+    </nav>
+    <div class="duo">
+      <div class="intro">
+        <h1>Yacine Doudou, développeur web junior</h1>
+        <p>Je termine mon baccalauréat en informatique à l’UQTR. J’ai mis en ligne des applications pour une entreprise d’importation, pour mon activité de barbier et pour préparer un examen de français. Je cherche un premier poste au Québec, à partir du printemps 2027.</p>
+        <div class="actions"><a class="bouton" href="#projets">Voir les projets</a> <a class="bouton clair" href="cv/CV-Yacine-Doudou-FR.pdf" download>Télécharger mon CV (PDF)</a></div>
+      </div>
+      <div class="telephones"><img src="images/doudou-telephone.webp" width="520" height="1067" alt="Site de DOUDOU AUTO sur téléphone"><img src="images/toctoc-telephone.webp" width="520" height="1067" alt="Site de Toctoc sur téléphone"><img src="images/cap60-telephone.webp" width="520" height="1067" alt="Accueil de Cap60 sur téléphone"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="projets" aria-label="Projets">
+  <article class="projet doudou bande">
+    <div class="cadre">
+      <div class="duo">
+        <div>
+          <h3>DOUDOU Gestion</h3>
+          <p class="sujet">Le site public et l’espace de gestion d’une entreprise familiale qui importe des voitures de Chine en Algérie.</p>
+          <div class="actions"><a class="bouton" href="https://doudou-auto.pages.dev/fr">Voir le site</a> <span>Code privé : il sert à une entreprise réelle.</span></div>
+        </div>
+        <div class="vue">
+          <img class="ecran" src="images/doudou-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Page d’accueil de DOUDOU Gestion">
+          <img class="mobile" src="images/doudou-gestion-telephone.webp" width="520" height="1067" loading="lazy" alt="DOUDOU Gestion sur téléphone">
+        </div>
+      </div>
+      <div class="details">
+        <div><h4>Problème</h4><p>L’entreprise doit présenter ses voitures, recevoir des demandes et suivre commandes, paiements et coûts, surtout depuis un téléphone.</p></div>
+        <div><h4>Solution</h4><p>Un site en français, arabe et anglais, relié à un espace privé. Une voiture modifiée dans l’espace privé change aussi sur le site.</p></div>
+        <div><h4>Fonctionnalités</h4><ul><li>Demandes, clients et commandes</li><li>Devis et reçus en français et en arabe</li><li>Paiements, coûts et bénéfices</li><li>Droits selon le rôle de chaque personne</li></ul></div>
+        <div><h4>Défi technique</h4><p>Publier sans casser la base. Chaque changement est rejoué dans une base vide, et la publication s’arrête si la vraie base est en retard sur le code.</p></div>
+      </div>
+      <p class="techno"><strong>Technologies :</strong> Next.js, React, TypeScript, PostgreSQL (Supabase), GitHub Actions, Cloudflare Pages. 91 tests automatisés.</p>
+    </div>
+  </article>
+  <article class="projet toctoc bande">
+    <div class="cadre">
+      <div class="duo">
+        <div>
+          <h3>Toctoc</h3>
+          <p class="sujet">La réservation en ligne et le carnet de gestion de mon activité de barbier à domicile.</p>
+          <div class="actions"><a class="bouton" href="https://toctoc-barbier.web.app">Voir le site</a> <span>Code privé : il sert à mon activité.</span></div>
+        </div>
+        <div class="vue">
+          <img class="ecran" src="images/toctoc-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Page d’accueil de Toctoc">
+          <img class="mobile" src="images/toctoc-suivi-telephone.webp" width="520" height="1067" loading="lazy" alt="Toctoc sur téléphone">
+        </div>
+      </div>
+      <div class="details">
+        <div><h4>Problème</h4><p>Mes clients doivent pouvoir réserver seuls, et je dois retrouver rendez-vous, fiches clients et revenus au même endroit.</p></div>
+        <div><h4>Solution</h4><p>Une page publique montre les heures libres et reçoit les demandes. Un carnet privé, réservé à mon compte, sert à tout gérer.</p></div>
+        <div><h4>Fonctionnalités</h4><ul><li>Réservation et suivi du rendez-vous</li><li>Agenda, congés et fiches clients</li><li>Revenus, dépenses et sauvegardes</li><li>Avis des clients et notifications</li></ul></div>
+        <div><h4>Défi technique</h4><p>Travailler sans réseau et protéger les données. Le carnet garde une copie locale, et les règles de la base réservent les fiches clients à mon seul compte.</p></div>
+      </div>
+      <p class="techno"><strong>Technologies :</strong> JavaScript sans framework, HTML, CSS, Firebase (Firestore, Hosting, connexion Google), Playwright. Plus de 110 tests automatisés, sur téléphone et sur ordinateur.</p>
+    </div>
+  </article>
+  <article class="projet cap60 bande">
+    <div class="cadre">
+      <div class="duo">
+        <div>
+          <h3>Cap60</h3>
+          <p class="sujet">Une application qui prépare au TCF, un examen de français, en 60 jours.</p>
+          <div class="actions"><a class="bouton" href="https://cap60.vercel.app">Voir l’application</a> <span>Code pas encore publié.</span></div>
+        </div>
+        <div class="vue">
+          <img class="ecran" src="images/cap60-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Page d’accueil de Cap60">
+          <img class="mobile" src="images/cap60-telephone.webp" width="520" height="1067" loading="lazy" alt="Cap60 sur téléphone">
+        </div>
+      </div>
+      <div class="details">
+        <div><h4>Problème</h4><p>Un candidat au TCF ne sait pas toujours quel est son niveau ni quoi travailler chaque jour.</p></div>
+        <div><h4>Solution</h4><p>L’application mesure le niveau, construit un programme de 60 jours et l’ajuste selon les résultats.</p></div>
+        <div><h4>Fonctionnalités</h4><ul><li>Test de niveau adaptatif</li><li>Cinq examens blancs</li><li>Vocabulaire en répétition espacée</li><li>Conversation et correction par IA</li></ul></div>
+        <div><h4>Défi technique</h4><p>Rester gratuite et fiable. Si le modèle d’IA principal est surchargé, l’application passe au suivant. Sans IA, les leçons, les examens et le programme fonctionnent encore.</p></div>
+      </div>
+      <p class="techno"><strong>Technologies :</strong> Next.js, React, TypeScript, PostgreSQL, Tailwind CSS, API Gemini, Vercel. 64 tests automatisés.</p>
+    </div>
+  </article>
+  <div class="bande">
+    <div class="cadre">
+      <h2>Autres réalisations</h2>
+      <div class="autres">
+        <article>
+          <img src="images/salon-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Page d’accueil de Assistant IA de réservation">
+          <h3>Assistant IA de réservation</h3>
+          <p>Projet universitaire supervisé, été 2026. Un agent bilingue comprend la demande du client et choisit parmi 9 fonctions pour créer, modifier ou annuler un rendez-vous. Le salon est fictif.</p>
+          <p class="t">Python, Flask, SQLAlchemy, SQLite, API OpenAI</p>
+          <p><a href="https://salon-agent-ia.onrender.com">Essayer la démo</a>. Le premier chargement prend environ 40 secondes.</p>
+        </article>
+        <article>
+          <img src="images/lieu-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Page d’accueil de Lieu Propre">
+          <h3>Lieu Propre</h3>
+          <p>Site bilingue d’une entreprise d’entretien ménager de Trois-Rivières, avec demande de devis et une page par service et par ville.</p>
+          <p class="t">Next.js, React, Tailwind CSS, Vercel</p>
+          <p><a href="https://www.lieupropre.ca/fr">Voir le site</a></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competences" class="competences bande">
+  <div class="cadre">
+    <h2>Compétences</h2>
+    <p style="margin-top:12px">Chaque technologie est liée à un projet où elle a servi.</p>
+    <table>
+      <tr><th scope="row">React et Next.js</th><td>DOUDOU Gestion, Cap60, Lieu Propre</td></tr><tr><th scope="row">TypeScript</th><td>DOUDOU Gestion, Cap60</td></tr><tr><th scope="row">JavaScript, HTML, CSS</th><td>Toctoc et tous les autres projets web</td></tr><tr><th scope="row">SQL et PostgreSQL</th><td>DOUDOU Gestion, Cap60</td></tr><tr><th scope="row">Firebase</th><td>Toctoc</td></tr><tr><th scope="row">Python et Flask</th><td>Assistant IA de réservation</td></tr><tr><th scope="row">Tests automatisés</th><td>DOUDOU Gestion, Toctoc, Cap60</td></tr><tr><th scope="row">Git et GitHub Actions</th><td>DOUDOU Gestion ; Git aussi pour Toctoc</td></tr><tr><th scope="row">Vus en cours</th><td>Java, C#, Angular, structures de données, réseaux</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="a-propos" class="bande">
+  <div class="cadre duo">
+    <div class="texte">
+      <h2>À propos</h2>
+      <p>J’étudie en informatique à l’UQTR, dans le cheminement Développement de logiciels. Il me reste un cours et un projet avant le diplôme.</p><p>J’aime partir d’un vrai besoin : une entreprise à gérer, un rendez-vous à prendre, un examen à préparer. Je vis à Trois-Rivières et je suis prêt à déménager pour le bon poste.</p>
+      <h4 style="margin-top:28px">Comment j’utilise l’IA</h4>
+      <p style="margin-top:0">Je développe avec un assistant de programmation, Claude Code, qui écrit une grande partie du code. Je définis les besoins, j’essaie les versions, je demande les corrections et je décide de la mise en ligne.</p>
+    </div>
+    <img class="portrait" src="images/yacine-doudou.webp" width="700" height="875" loading="lazy" alt="Portrait de Yacine Doudou">
+  </div>
+</section>
+
+<section id="parcours" class="bande" style="padding-top:0">
+  <div class="cadre parcours">
+    <div><h2>Formation</h2><h3>Baccalauréat en informatique, cheminement Développement de logiciels</h3><p>Université du Québec à Trois-Rivières</p><p>Fin prévue : printemps 2027</p></div>
+    <div><h2>Expérience</h2><h3>Barbier à domicile, travail autonome</h3><p>Toctoc, Trois-Rivières, en cours</p><p>Service à la clientèle, gestion des rendez-vous, des prix et des revenus.</p></div>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="contact bande">
+  <div class="cadre">
+    <h2>Contact</h2>
+    <p style="margin-top:14px">Vous cherchez un développeur web junior ? Écrivez-moi.</p>
+    <div class="liens"><a href="mailto:Yacine.Doudou@uqtr.ca">Yacine.Doudou@uqtr.ca</a> <a href="https://www.linkedin.com/in/yacine-doudou-a2a972381/">LinkedIn</a> <a href="https://github.com/Yacinedou">GitHub</a></div>
+    <div class="actions"><a class="bouton" href="cv/CV-Yacine-Doudou-FR.pdf" download>Télécharger mon CV (PDF)</a></div>
+  </div>
+</footer>
+</body>
+</html>

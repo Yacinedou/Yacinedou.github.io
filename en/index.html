@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yacine Doudou, junior web developer in Trois-Rivières</title>
+  <meta name="description" content="Portfolio of Yacine Doudou, final-year computer science student at UQTR: web applications in React, TypeScript, PostgreSQL and Firebase.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="accueil">
+  <div class="cadre">
+    <nav>
+      <a class="nom" href="#">Yacine Doudou</a>
+      <a href="#projets">Projects</a> <a href="#competences">Skills</a> <a href="#a-propos">About</a> <a href="#parcours">Background</a> <a href="#contact">Contact</a> 
+      <a href="../index.html" hreflang="fr" lang="fr">Français</a>
+    </nav>
+    <div class="duo">
+      <div class="intro">
+        <h1>Yacine Doudou, junior web developer</h1>
+        <p>I am finishing my computer science degree at UQTR. I have launched applications for an import business, for my own barber service and for French exam preparation. I am looking for a first position in Quebec, starting in spring 2027.</p>
+        <div class="actions"><a class="bouton" href="#projets">See the projects</a> <a class="bouton clair" href="../cv/CV-Yacine-Doudou-EN.pdf" download>Download my resume (PDF)</a></div>
+      </div>
+      <div class="telephones"><img src="../images/doudou-telephone.webp" width="520" height="1067" alt="DOUDOU AUTO site on a phone"><img src="../images/toctoc-telephone.webp" width="520" height="1067" alt="Toctoc site on a phone"><img src="../images/cap60-telephone.webp" width="520" height="1067" alt="Cap60 home page on a phone"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="projets" aria-label="Projects">
+  <article class="projet doudou bande">
+    <div class="cadre">
+      <div class="duo">
+        <div>
+          <h3>DOUDOU Gestion</h3>
+          <p class="sujet">The public site and management area of a family business that imports cars from China to Algeria.</p>
+          <div class="actions"><a class="bouton" href="https://doudou-auto.pages.dev/en">Visit the site</a> <span>Private code: it runs a real business.</span></div>
+        </div>
+        <div class="vue">
+          <img class="ecran" src="../images/doudou-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Home page of DOUDOU Gestion">
+          <img class="mobile" src="../images/doudou-gestion-telephone.webp" width="520" height="1067" loading="lazy" alt="DOUDOU Gestion on a phone">
+        </div>
+      </div>
+      <div class="details">
+        <div><h4>Problem</h4><p>The business needs to show its cars, receive requests and follow orders, payments and costs, mostly from a phone.</p></div>
+        <div><h4>Solution</h4><p>A site in French, Arabic and English, linked to a private area. A car changed in the private area also changes on the site.</p></div>
+        <div><h4>Features</h4><ul><li>Requests, customers and orders</li><li>Quotes and receipts in French and Arabic</li><li>Payments, costs and profit</li><li>Rights based on each person’s role</li></ul></div>
+        <div><h4>Technical challenge</h4><p>Publishing without breaking the database. Each change is replayed in an empty database, and publishing stops if the real database is behind the code.</p></div>
+      </div>
+      <p class="techno"><strong>Technologies:</strong> Next.js, React, TypeScript, PostgreSQL (Supabase), GitHub Actions, Cloudflare Pages. 91 automated tests.</p>
+    </div>
+  </article>
+  <article class="projet toctoc bande">
+    <div class="cadre">
+      <div class="duo">
+        <div>
+          <h3>Toctoc</h3>
+          <p class="sujet">Online booking and a business log for my mobile barber service.</p>
+          <div class="actions"><a class="bouton" href="https://toctoc-barbier.web.app">Visit the site</a> <span>Private code: it runs my business.</span></div>
+        </div>
+        <div class="vue">
+          <img class="ecran" src="../images/toctoc-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Home page of Toctoc">
+          <img class="mobile" src="../images/toctoc-suivi-telephone.webp" width="520" height="1067" loading="lazy" alt="Toctoc on a phone">
+        </div>
+      </div>
+      <div class="details">
+        <div><h4>Problem</h4><p>My customers need to book on their own, and I need appointments, customer records and income in one place.</p></div>
+        <div><h4>Solution</h4><p>A public page shows the free times and receives requests. A private log, open only to my account, manages everything.</p></div>
+        <div><h4>Features</h4><ul><li>Booking and appointment tracking</li><li>Calendar, days off and customer records</li><li>Income, expenses and backups</li><li>Customer reviews and notifications</li></ul></div>
+        <div><h4>Technical challenge</h4><p>Working without a network and protecting data. The log keeps a local copy, and the database rules restrict customer records to my account alone.</p></div>
+      </div>
+      <p class="techno"><strong>Technologies:</strong> JavaScript without a framework, HTML, CSS, Firebase (Firestore, Hosting, Google sign-in), Playwright. More than 110 automated tests, on phone and computer.</p>
+    </div>
+  </article>
+  <article class="projet cap60 bande">
+    <div class="cadre">
+      <div class="duo">
+        <div>
+          <h3>Cap60</h3>
+          <p class="sujet">An application that prepares people for the TCF, a French exam, in 60 days.</p>
+          <div class="actions"><a class="bouton" href="https://cap60.vercel.app">Visit the application</a> <span>Code not published yet.</span></div>
+        </div>
+        <div class="vue">
+          <img class="ecran" src="../images/cap60-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Home page of Cap60">
+          <img class="mobile" src="../images/cap60-telephone.webp" width="520" height="1067" loading="lazy" alt="Cap60 on a phone">
+        </div>
+      </div>
+      <div class="details">
+        <div><h4>Problem</h4><p>People preparing for the TCF do not always know their level or what to work on each day.</p></div>
+        <div><h4>Solution</h4><p>The application measures the level, builds a 60-day programme and adjusts it to the results.</p></div>
+        <div><h4>Features</h4><ul><li>Adaptive level test</li><li>Five mock exams</li><li>Vocabulary with spaced repetition</li><li>AI conversation and correction</li></ul></div>
+        <div><h4>Technical challenge</h4><p>Staying free and reliable. If the main AI model is overloaded, the application moves to the next one. Without AI, the lessons, exams and programme still work.</p></div>
+      </div>
+      <p class="techno"><strong>Technologies:</strong> Next.js, React, TypeScript, PostgreSQL, Tailwind CSS, Gemini API, Vercel. 64 automated tests.</p>
+    </div>
+  </article>
+  <div class="bande">
+    <div class="cadre">
+      <h2>Other work</h2>
+      <div class="autres">
+        <article>
+          <img src="../images/salon-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Home page of AI booking assistant">
+          <h3>AI booking assistant</h3>
+          <p>Supervised university project, summer 2026. A bilingual agent understands the customer’s request and picks from 9 functions to create, change or cancel an appointment. The salon is fictional.</p>
+          <p class="t">Python, Flask, SQLAlchemy, SQLite, OpenAI API</p>
+          <p><a href="https://salon-agent-ia.onrender.com">Try the demo</a>. The first load takes about 40 seconds.</p>
+        </article>
+        <article>
+          <img src="../images/lieu-ordinateur.webp" width="1200" height="750" loading="lazy" alt="Home page of Lieu Propre">
+          <h3>Lieu Propre</h3>
+          <p>Bilingual site for a cleaning company in Trois-Rivières, with a quote request and one page per service and per city.</p>
+          <p class="t">Next.js, React, Tailwind CSS, Vercel</p>
+          <p><a href="https://www.lieupropre.ca/en">Visit the site</a></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competences" class="competences bande">
+  <div class="cadre">
+    <h2>Skills</h2>
+    <p style="margin-top:12px">Each technology is tied to a project that uses it.</p>
+    <table>
+      <tr><th scope="row">React and Next.js</th><td>DOUDOU Gestion, Cap60, Lieu Propre</td></tr><tr><th scope="row">TypeScript</th><td>DOUDOU Gestion, Cap60</td></tr><tr><th scope="row">JavaScript, HTML, CSS</th><td>Toctoc and all the other web projects</td></tr><tr><th scope="row">SQL and PostgreSQL</th><td>DOUDOU Gestion, Cap60</td></tr><tr><th scope="row">Firebase</th><td>Toctoc</td></tr><tr><th scope="row">Python and Flask</th><td>AI booking assistant</td></tr><tr><th scope="row">Automated tests</th><td>DOUDOU Gestion, Toctoc, Cap60</td></tr><tr><th scope="row">Git and GitHub Actions</th><td>DOUDOU Gestion; Git also for Toctoc</td></tr><tr><th scope="row">From coursework</th><td>Java, C#, Angular, data structures, networks</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="a-propos" class="bande">
+  <div class="cadre duo">
+    <div class="texte">
+      <h2>About</h2>
+      <p>I study computer science at UQTR, on the software development path. I have one course and one project left before I graduate.</p><p>I like to start from a real need: a business to run, an appointment to book, an exam to prepare for. I live in Trois-Rivières and I am willing to relocate for the right position.</p>
+      <h4 style="margin-top:28px">How I use AI</h4>
+      <p style="margin-top:0">I develop with a coding assistant, Claude Code, which writes much of the code. I define the requirements, try each version, ask for corrections and decide when it goes live.</p>
+    </div>
+    <img class="portrait" src="../images/yacine-doudou.webp" width="700" height="875" loading="lazy" alt="Portrait of Yacine Doudou">
+  </div>
+</section>
+
+<section id="parcours" class="bande" style="padding-top:0">
+  <div class="cadre parcours">
+    <div><h2>Education</h2><h3>Bachelor’s degree in Computer Science, Software Development path</h3><p>Université du Québec à Trois-Rivières</p><p>Expected spring 2027</p></div>
+    <div><h2>Experience</h2><h3>Mobile barber, self-employed</h3><p>Toctoc, Trois-Rivières, current</p><p>Customer service, managing appointments, prices and income.</p></div>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="contact bande">
+  <div class="cadre">
+    <h2>Contact</h2>
+    <p style="margin-top:14px">Looking for a junior web developer? Write to me.</p>
+    <div class="liens"><a href="mailto:Yacine.Doudou@uqtr.ca">Yacine.Doudou@uqtr.ca</a> <a href="https://www.linkedin.com/in/yacine-doudou-a2a972381/">LinkedIn</a> <a href="https://github.com/Yacinedou">GitHub</a></div>
+    <div class="actions"><a class="bouton" href="../cv/CV-Yacine-Doudou-EN.pdf" download>Download my resume (PDF)</a></div>
+  </div>
+</footer>
+</body>
+</html>
